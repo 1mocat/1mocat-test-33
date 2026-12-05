@@ -1,4 +1,4 @@
-#!/bin/nonexistent
+#!/bin/bash
 # Report generation script
 
 # Check if processed data exists
